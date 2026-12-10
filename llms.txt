@@ -1,0 +1,32 @@
+# JXD VibeLabs
+
+> Projects by Jiří X. Doležal: Bug Ware, a collection of Windows desktop utilities, and TuxRating (AI Snail Test), an independent comparison of AI-generated web animations.
+
+The GitHub Pages site is primarily in Czech. The Microsoft Store pages below are the product listings for downloads and availability.
+
+## Bug Ware
+
+- [Bug Ware catalog](https://jxd-cmyk.github.io/#bugware): All nine apps with interface screenshots and Microsoft Store links.
+- [BIBUWAY](https://apps.microsoft.com/detail/9n2qxlzmr8st): Local history of file and folder changes on Windows.
+- [Bug Clock](https://apps.microsoft.com/detail/9nn4mqpz160t): Desktop clock with insect photography.
+- [Bug mdPad](https://apps.microsoft.com/detail/9p4s1sjvxv9k): Markdown and plain-text editor for Windows.
+- [Bug Player](https://apps.microsoft.com/detail/9nnqp58bbrs4): Audio player for Windows.
+- [Bug Video](https://apps.microsoft.com/detail/9pcwj80qc9bn): Video player for Windows.
+- [Bug Dance](https://apps.microsoft.com/detail/9n2sxrc95vv5): Animated insect companions for the Windows desktop.
+- [Spider Watch](https://apps.microsoft.com/detail/9p6fx1k5143z): Compact desktop system monitor.
+- [Bug Guard](https://apps.microsoft.com/detail/9NH4BVJ80J4H): Passive Windows change and event monitor.
+- [Bug Order](https://apps.microsoft.com/detail/9nhs1t4vwnz1?hl=en-US&gl=CZ): Find and review empty folders before removal.
+
+## TuxRating (AI Snail Test)
+
+- [AI Snail Test overview](https://jxd-cmyk.github.io/#tuxrating): A shared task for free versions of AI models: create a web animation of an ammonite shell growing from a point. Scores are the author's assessment of this task, not a general model ranking.
+- [Benchmark: current results and test principle](https://jxd.cz/jxd-ai-snail-benchmark/): Current measurement, methodology, and downloadable source archives.
+- [Winners](https://jxd.cz/jxd-ai-snail-benchmark/winners/): Winning entries and screenshots from previous rounds.
+- [November 17, 2026](https://jxd.cz/jxd-ai-snail-benchmark/mereni-2026-2026_11_29/): Archived measurement.
+- [October 29, 2026](https://jxd.cz/jxd-ai-snail-benchmark/mereni-2026-29-rijna/): Archived measurement.
+- [October 7–9, 2026](https://jxd.cz/jxd-ai-snail-benchmark/mereni-2026-10_07-10_09/): Archived measurement.
+
+## Optional
+
+- [Soul](https://jxd-cmyk.github.io/soul/): The original personal landing page, preserved as an archive.
+- [GitHub repository](https://github.com/jxd-cmyk/jxd-cmyk.github.io): Source for the GitHub Pages site.
