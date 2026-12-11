@@ -2,7 +2,7 @@
 
 > Projects by Jiří X. Doležal: Bug Ware, a collection of Windows desktop utilities, and TuxRating (AI Snail Test), an independent comparison of AI-generated web animations.
 
-The GitHub Pages site is primarily in Czech. The Microsoft Store pages below are the product listings for downloads and availability.
+The GitHub Pages site is bilingual: Czech text appears first, followed by its English translation after a # separator. The Microsoft Store pages below are the product listings for downloads and availability.
 
 ## Bug Ware
 
