@@ -17,16 +17,19 @@
 #geographical-spread figcaption{margin-top:.55rem;color:var(--muted);font-size:.875rem}
 #geographical-spread .spread-panel{border-top:1px solid var(--edge);margin-top:1.35rem;padding-top:1.1rem}
 #geographical-spread .spread-chart{margin:0}
-#geographical-spread .spread-pie{width:min(100%,390px);aspect-ratio:1;border-radius:50%;position:relative;margin:1rem auto;background:conic-gradient(#e58d91 0.0000000% 1.7543860%,#e9ae71 1.7543860% 3.5087719%,#f2da77 3.5087719% 47.3684211%,#99d885 47.3684211% 49.1228070%,#49c7a6 49.1228070% 52.6315789%,#79d9ee 52.6315789% 54.3859649%,#b4a1ef 54.3859649% 56.1403509%,#eeb6da 56.1403509% 59.6491228%,#fc9d71 59.6491228% 61.4035088%,#cadf72 61.4035088% 63.1578947%,#89d5b0 63.1578947% 64.9122807%,#5a9ee9 64.9122807% 66.6666667%,#dfa5e9 66.6666667% 68.4210526%,#f77f84 68.4210526% 70.1754386%,#efbc87 70.1754386% 73.6842105%,#9acef1 73.6842105% 80.7017544%,#9eafff 80.7017544% 98.2456140%,#d5a5c2 98.2456140% 100.0000000%)}
+#geographical-spread .spread-pie{width:min(100%,390px);aspect-ratio:1;border-radius:50%;position:relative;margin:1rem auto;background:conic-gradient(#b8e4a6 0.0000000% 1.6666667%,#e58d91 1.6666667% 3.3333333%,#e9ae71 3.3333333% 5.0000000%,#f2da77 5.0000000% 46.6666667%,#99d885 46.6666667% 48.3333333%,#49c7a6 48.3333333% 51.6666667%,#79d9ee 51.6666667% 53.3333333%,#b4a1ef 53.3333333% 55.0000000%,#eeb6da 55.0000000% 58.3333333%,#fc9d71 58.3333333% 60.0000000%,#a7b2f3 60.0000000% 61.6666667%,#cadf72 61.6666667% 63.3333333%,#89d5b0 63.3333333% 65.0000000%,#5a9ee9 65.0000000% 66.6666667%,#dfa5e9 66.6666667% 68.3333333%,#f77f84 68.3333333% 70.0000000%,#efbc87 70.0000000% 73.3333333%,#9acef1 73.3333333% 80.0000000%,#9eafff 80.0000000% 96.6666667%,#d5a5c2 96.6666667% 98.3333333%,#f2ae93 98.3333333% 100.0000000%)}
 #geographical-spread .spread-pie span{position:absolute;transform:translate(-50%,-50%);font-size:clamp(8px,2.4vw,12px);line-height:1;font-weight:bold;color:#101319}
-#geographical-spread .spread-legend{list-style:none;padding:0;margin:.65rem 0 1rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.3rem}
-#geographical-spread .spread-legend li{display:grid;grid-template-columns:2em minmax(0,1fr) auto;align-items:baseline;gap:.45rem;padding:.4rem 0;border-bottom:1px solid var(--edge)}
 #geographical-spread .spread-id{background:var(--slice);color:#101319;text-align:center;font-size:.81em;font-weight:bold}
+#geographical-spread .spread-table{width:100%;border-collapse:collapse;margin:.65rem 0 1rem}
+#geographical-spread .spread-table th,#geographical-spread .spread-table td{padding:.42rem .45rem;border-bottom:1px solid var(--edge);text-align:left;vertical-align:baseline}
+#geographical-spread .spread-table thead th{color:var(--blue)}
+#geographical-spread .spread-table th:last-child,#geographical-spread .spread-table td:last-child{text-align:right}
+#geographical-spread .spread-table .spread-id{display:inline-block;min-width:2em;padding:0 .2rem}
+@media(max-width:430px){#geographical-spread .spread-table th,#geographical-spread .spread-table td{padding:.35rem .25rem;overflow-wrap:anywhere}#geographical-spread .spread-table .meta{display:block}}
 #geographical-spread .spread-value{white-space:nowrap;font-variant-numeric:tabular-nums}
 #geographical-spread .spread-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(88px,100%),1fr));gap:.65rem;margin-top:.85rem;list-style:none;padding:0}
 #geographical-spread .spread-gallery img{width:100%;height:auto;display:block;border:1px solid var(--edge)}
 #geographical-spread summary{cursor:pointer;color:var(--cyan)}
-@media(max-width:750px){#geographical-spread .spread-legend{grid-template-columns:1fr}}
 </style><link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48"></head>
 <body><header><div class="top"><strong>&gt; JXD VibeLabs_</strong><nav lang="en" aria-label="Main navigation"><a href="#tuxrating">AI Snail Test</a><a href="#bugware">Bug Ware</a><a href="#non-core">Non-core products</a><a href="#geographical-spread">Geographical spread</a><a href="./soul/index.html">Soul</a></nav></div></header>
 <main><div class="hero"><div class="hero-copy"><p class="tag"># JIŘÍ X. DOLEŽAL</p><h1>JXD VibeLabs</h1><p class="lede" lang="en">Vibe coding is the last bastion of rationality.</p><p class="sub">Aplikace pro Windows a benchmark generativní AI. # <span lang="en">Windows application and generative AI benchmark.</span></p><a class="button" href="#bugware">Prohlédnout aplikace&nbsp; ↓ # <span lang="en">Explore the apps ↓</span></a></div>
@@ -81,60 +84,69 @@
   <div class="section-head"><h2 id="spread-title">04 / Geografické rozšíření softwaru # <span lang="en">Geographical spread of software</span></h2></div>
   <div class="feature">
     <p>Instalace aplikací JXD VibeLabs podle zemí. # <span lang="en">JXD VibeLabs software installations by country.</span></p>
-    <p class="meta">Aktualizace: <time datetime="2026-12-13">13. 12. 2026</time> # <span lang="en">Updated 13 December 2026.</span></p>
+    <p class="meta">Aktualizace: <time datetime="2026-12-15">15. 12. 2026</time> # <span lang="en">Updated 15 December 2026.</span></p>
     <figure class="spread-map">
-      <a href="https://jxd.cz/wp-content/uploads/2026/12/Starozitna-mapa-sveta_2026_12_13_Ekvador.webp" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit mapu (nová karta) # Enlarge map (new tab)"><img src="https://jxd.cz/wp-content/uploads/2026/12/Starozitna-mapa-sveta_2026_12_13_Ekvador.webp" width="1536" height="1024" alt="Starožitná mapa zemí s instalacemi JXD VibeLabs # Antique map of countries with JXD VibeLabs installations" loading="lazy" decoding="async"></a>
+      <a href="./assets/geographical-spread-2026-12-15.webp" target="_blank" rel="noopener noreferrer" aria-label="Zvětšit mapu (nová karta) # Enlarge map (new tab)"><img src="./assets/geographical-spread-2026-12-15.webp" width="1536" height="1024" alt="Starožitná mapa zemí s instalacemi JXD VibeLabs # Antique map of countries with JXD VibeLabs installations" loading="lazy" decoding="async"></a>
       <figcaption>Mapa ukazuje rozšíření, ne velikost podílů. # <span lang="en">The map shows where the apps are installed, not each country's share.</span></figcaption>
     </figure>
     <div class="spread-panel">
-      <h3>Podíl na všech instalacích # <span lang="en">Share of all installations</span></h3>
+      <h3>Podíl podle zemí # <span lang="en">Share by country</span></h3>
       <figure class="spread-chart">
         <div class="spread-pie" aria-hidden="true">
-          <span style="left:52.369%;top:7.065%">01</span>
-          <span style="left:57.078%;top:7.586%">02</span>
-          <span style="left:92.984%;top:51.185%">03</span>
-          <span style="left:54.730%;top:92.739%">04</span>
-          <span style="left:47.631%;top:92.935%">05</span>
-          <span style="left:40.597%;top:91.959%">06</span>
-          <span style="left:36.038%;top:90.670%">07</span>
-          <span style="left:29.534%;top:87.817%">08</span>
-          <span style="left:23.589%;top:83.933%">09</span>
-          <span style="left:20.016%;top:80.822%">10</span>
-          <span style="left:16.808%;top:77.336%">11</span>
-          <span style="left:14.002%;top:73.519%">12</span>
-          <span style="left:11.633%;top:69.416%">13</span>
-          <span style="left:9.730%;top:65.077%">14</span>
-          <span style="left:7.798%;top:58.244%">15</span>
-          <span style="left:7.408%;top:44.094%">16</span>
-          <span style="left:23.589%;top:16.067%">17</span>
-          <span style="left:47.631%;top:7.065%">18</span>
+          <span style="left:52.250%;top:7.059%">01</span>
+          <span style="left:56.727%;top:7.529%">02</span>
+          <span style="left:61.129%;top:8.465%">03</span>
+          <span style="left:92.941%;top:52.250%">04</span>
+          <span style="left:56.727%;top:92.471%">05</span>
+          <span style="left:50.000%;top:93.000%">06</span>
+          <span style="left:43.273%;top:92.471%">07</span>
+          <span style="left:38.871%;top:91.535%">08</span>
+          <span style="left:32.510%;top:89.282%">09</span>
+          <span style="left:26.581%;top:86.063%">10</span>
+          <span style="left:22.939%;top:83.417%">11</span>
+          <span style="left:19.594%;top:80.406%">12</span>
+          <span style="left:16.583%;top:77.061%">13</span>
+          <span style="left:13.937%;top:73.419%">14</span>
+          <span style="left:11.687%;top:69.522%">15</span>
+          <span style="left:9.856%;top:65.410%">16</span>
+          <span style="left:7.940%;top:58.940%">17</span>
+          <span style="left:7.236%;top:45.505%">18</span>
+          <span style="left:21.227%;top:18.045%">19</span>
+          <span style="left:43.273%;top:7.529%">20</span>
+          <span style="left:47.750%;top:7.059%">21</span>
         </div>
-        <figcaption>Čísla ve výsečích odpovídají značkám v seznamu. # <span lang="en">Slice numbers match the labels in the list below.</span></figcaption>
+        <figcaption>Čísla ve výsečích odpovídají značkám v tabulce. # <span lang="en">Slice numbers match the labels in the table below.</span></figcaption>
       </figure>
     </div>
     <div class="spread-panel">
-      <h3>Země v abecedním pořadí # <span lang="en">Countries in Czech alphabetical order</span></h3>
-      <ol class="spread-legend" role="list">
-        <li><span class="spread-id" style="--slice:#e58d91" aria-hidden="true">01</span><span>Bosna a Hercegovina <span class="meta">(Evropa)</span> # <span lang="en">Bosnia and Herzegovina <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#e9ae71" aria-hidden="true">02</span><span>Bulharsko <span class="meta">(Evropa)</span> # <span lang="en">Bulgaria <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#f2da77" aria-hidden="true">03</span><span>Česko <span class="meta">(Evropa)</span> # <span lang="en">Czechia <span class="meta">(Europe)</span></span></span><strong class="spread-value">43,86&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#99d885" aria-hidden="true">04</span><span>Ekvádor <span class="meta">(Jižní Amerika)</span> # <span lang="en">Ecuador <span class="meta">(South America)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#49c7a6" aria-hidden="true">05</span><span>Filipíny <span class="meta">(Asie)</span> # <span lang="en">Philippines <span class="meta">(Asia)</span></span></span><strong class="spread-value">3,51&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#79d9ee" aria-hidden="true">06</span><span>Francie <span class="meta">(Evropa)</span> # <span lang="en">France <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#b4a1ef" aria-hidden="true">07</span><span>Honduras <span class="meta">(Severní Amerika)</span> # <span lang="en">Honduras <span class="meta">(North America)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#eeb6da" aria-hidden="true">08</span><span>Itálie <span class="meta">(Evropa)</span> # <span lang="en">Italy <span class="meta">(Europe)</span></span></span><strong class="spread-value">3,51&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#fc9d71" aria-hidden="true">09</span><span>Keňa <span class="meta">(Afrika)</span> # <span lang="en">Kenya <span class="meta">(Africa)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#cadf72" aria-hidden="true">10</span><span>Mexiko <span class="meta">(Severní Amerika)</span> # <span lang="en">Mexico <span class="meta">(North America)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#89d5b0" aria-hidden="true">11</span><span>Německo <span class="meta">(Evropa)</span> # <span lang="en">Germany <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#5a9ee9" aria-hidden="true">12</span><span>Nizozemsko <span class="meta">(Evropa)</span> # <span lang="en">Netherlands <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#dfa5e9" aria-hidden="true">13</span><span>Omán <span class="meta">(Asie)</span> # <span lang="en">Oman <span class="meta">(Asia)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#f77f84" aria-hidden="true">14</span><span>Polsko <span class="meta">(Evropa)</span> # <span lang="en">Poland <span class="meta">(Europe)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#efbc87" aria-hidden="true">15</span><span>Rusko <span class="meta">(Evropa a Asie)</span> # <span lang="en">Russia <span class="meta">(Europe and Asia)</span></span></span><strong class="spread-value">3,51&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#9acef1" aria-hidden="true">16</span><span>Slovensko <span class="meta">(Evropa)</span> # <span lang="en">Slovakia <span class="meta">(Europe)</span></span></span><strong class="spread-value">7,02&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#9eafff" aria-hidden="true">17</span><span>Spojené státy americké <span class="meta">(Severní Amerika)</span> # <span lang="en">United States <span class="meta">(North America)</span></span></span><strong class="spread-value">17,54&nbsp;%</strong></li>
-        <li><span class="spread-id" style="--slice:#d5a5c2" aria-hidden="true">18</span><span>Uruguay <span class="meta">(Jižní Amerika)</span> # <span lang="en">Uruguay <span class="meta">(South America)</span></span></span><strong class="spread-value">1,75&nbsp;%</strong></li>
-      </ol>
-      <p class="meta">Podíly vycházejí ze součtu instalací podle zemí a jsou zaokrouhlené. Nejde o počet uživatelů. # <span lang="en">Shares are calculated from installation totals by country and rounded. Installations are not unique users.</span></p>
+      <h3 id="spread-countries-title">Země v abecedním pořadí # <span lang="en">Countries in Czech alphabetical order</span></h3>
+      <table class="spread-table" aria-labelledby="spread-countries-title">
+        <thead><tr><th scope="col">Graf # <span lang="en">Chart</span></th><th scope="col">Země # <span lang="en">Country</span></th><th scope="col">Podíl # <span lang="en">Share</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="spread-id" style="--slice:#b8e4a6">01</span></td><th scope="row">Belgie <span class="meta">(Evropa)</span> # <span lang="en">Belgium <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#e58d91">02</span></td><th scope="row">Bosna a Hercegovina <span class="meta">(Evropa)</span> # <span lang="en">Bosnia and Herzegovina <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#e9ae71">03</span></td><th scope="row">Bulharsko <span class="meta">(Evropa)</span> # <span lang="en">Bulgaria <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#f2da77">04</span></td><th scope="row">Česko <span class="meta">(Evropa)</span> # <span lang="en">Czechia <span class="meta">(Europe)</span></span></th><td class="spread-value">41,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#99d885">05</span></td><th scope="row">Ekvádor <span class="meta">(Jižní Amerika)</span> # <span lang="en">Ecuador <span class="meta">(South America)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#49c7a6">06</span></td><th scope="row">Filipíny <span class="meta">(Asie)</span> # <span lang="en">Philippines <span class="meta">(Asia)</span></span></th><td class="spread-value">3,33&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#79d9ee">07</span></td><th scope="row">Francie <span class="meta">(Evropa)</span> # <span lang="en">France <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#b4a1ef">08</span></td><th scope="row">Honduras <span class="meta">(Severní Amerika)</span> # <span lang="en">Honduras <span class="meta">(North America)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#eeb6da">09</span></td><th scope="row">Itálie <span class="meta">(Evropa)</span> # <span lang="en">Italy <span class="meta">(Europe)</span></span></th><td class="spread-value">3,33&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#fc9d71">10</span></td><th scope="row">Keňa <span class="meta">(Afrika)</span> # <span lang="en">Kenya <span class="meta">(Africa)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#a7b2f3">11</span></td><th scope="row">Korea <span class="meta">(Asie)</span> # <span lang="en">Korea <span class="meta">(Asia)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#cadf72">12</span></td><th scope="row">Mexiko <span class="meta">(Severní Amerika)</span> # <span lang="en">Mexico <span class="meta">(North America)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#89d5b0">13</span></td><th scope="row">Německo <span class="meta">(Evropa)</span> # <span lang="en">Germany <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#5a9ee9">14</span></td><th scope="row">Nizozemsko <span class="meta">(Evropa)</span> # <span lang="en">Netherlands <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#dfa5e9">15</span></td><th scope="row">Omán <span class="meta">(Asie)</span> # <span lang="en">Oman <span class="meta">(Asia)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#f77f84">16</span></td><th scope="row">Polsko <span class="meta">(Evropa)</span> # <span lang="en">Poland <span class="meta">(Europe)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#efbc87">17</span></td><th scope="row">Rusko <span class="meta">(Evropa a Asie)</span> # <span lang="en">Russia <span class="meta">(Europe and Asia)</span></span></th><td class="spread-value">3,33&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#9acef1">18</span></td><th scope="row">Slovensko <span class="meta">(Evropa)</span> # <span lang="en">Slovakia <span class="meta">(Europe)</span></span></th><td class="spread-value">6,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#9eafff">19</span></td><th scope="row">Spojené státy americké <span class="meta">(Severní Amerika)</span> # <span lang="en">United States <span class="meta">(North America)</span></span></th><td class="spread-value">16,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#d5a5c2">20</span></td><th scope="row">Uruguay <span class="meta">(Jižní Amerika)</span> # <span lang="en">Uruguay <span class="meta">(South America)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+          <tr><td><span class="spread-id" style="--slice:#f2ae93">21</span></td><th scope="row">Uzbekistán <span class="meta">(Asie)</span> # <span lang="en">Uzbekistan <span class="meta">(Asia)</span></span></th><td class="spread-value">1,67&nbsp;%</td></tr>
+        </tbody>
+      </table>
+      <p class="meta">Podíly vycházejí z aktualizovaného přehledu a jsou zaokrouhlené. Označení Korea nerozlišuje severní a jižní část poloostrova. # <span lang="en">Shares are rounded and based on the updated country data. The label Korea does not distinguish between the north and south of the peninsula.</span></p>
     </div>
     <details class="spread-panel"><summary>Galerie aplikací # <span lang="en">App gallery</span></summary>
       <ul class="spread-gallery">
