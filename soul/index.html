@@ -82,4 +82,275 @@ kdo vydávají hořkost za sladkost a sladkost za hořkost! # <span lang="en">Wo
 <li><p><label><input type="checkbox" checked="" />SOLVED</label></p></li>
 </ul>
 <hr />
+<section id="rule-30" aria-labelledby="rule-30-title">
+<h2 id="rule-30-title">Rule 30 / <span lang="en">Interactive simulation</span></h2>
+<div id="jxd-rule30-wrap">
+  <style>
+    #jxd-rule30-wrap {
+      all: initial;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      background-color: #000000;
+      color: #ffffff;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      border: 2px solid #ffffff;
+      box-sizing: border-box;
+      max-width: 100%;
+    }
+
+    #jxd-rule30-wrap *,
+    #jxd-rule30-wrap *::before,
+    #jxd-rule30-wrap *::after {
+      box-sizing: border-box;
+    }
+
+    #jxd-rule30-wrap .r30-frame {
+      border: 2px solid #ffffff;
+      background-color: #000000;
+      line-height: 0;
+      max-width: 100%;
+    }
+
+    #jxd-rule30-wrap canvas {
+      display: block;
+      width: 640px;
+      height: auto;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+    }
+
+    #jxd-rule30-wrap .r30-toolbar {
+      width: 640px;
+      max-width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid #ffffff;
+      padding: 8px 12px;
+      font-size: 14px;
+      background-color: #000000;
+      color: #ffffff;
+    }
+
+    #jxd-rule30-wrap .r30-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #jxd-rule30-wrap button {
+      background-color: #000000;
+      color: #ffffff;
+      border: 1px solid #ffffff;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-size: 13px;
+      line-height: 1.2;
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+
+    #jxd-rule30-wrap button:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+  </style>
+
+  <div class="r30-frame">
+    <canvas id="r30Canvas" width="640" height="640" aria-label="Vizualizace buněčného automatu Rule 30"></canvas>
+  </div>
+
+  <div class="r30-toolbar">
+    <span id="r30Readout">RULE 30 | GEN: 0</span>
+    <div class="r30-controls">
+      <button id="r30Toggle" type="button">[ PAUZA ]</button>
+      <button id="r30Step" type="button">[ KROK ]</button>
+      <button id="r30Random" type="button">[ NÁHODNÝ START ]</button>
+      <button id="r30Reset" type="button">[ STŘED ]</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.getElementById("jxd-rule30-wrap");
+      if (!root) return;
+
+      const canvas = root.querySelector("#r30Canvas");
+      const ctx = canvas.getContext("2d");
+      const readout = root.querySelector("#r30Readout");
+      const btnToggle = root.querySelector("#r30Toggle");
+      const btnStep = root.querySelector("#r30Step");
+      const btnRandom = root.querySelector("#r30Random");
+      const btnReset = root.querySelector("#r30Reset");
+
+      const WIDTH = 640;
+      const HEIGHT = 640;
+      const CELL_SIZE = 4;
+      const COLS = Math.floor(WIDTH / CELL_SIZE);
+      const ROWS = Math.floor(HEIGHT / CELL_SIZE);
+
+      const RULE = 30;
+      const STEP_INTERVAL = 0.035;
+
+      const state = {
+        running: true,
+        generation: 0,
+        accumulator: 0,
+        lastTime: null,
+        history: []
+      };
+
+      function setupCanvas() {
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = WIDTH * dpr;
+        canvas.height = HEIGHT * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function updateReadout() {
+        readout.textContent = "RULE " + RULE + " | GEN: " + state.generation;
+      }
+
+      function initSimulation(randomSeed) {
+        const firstRow = new Uint8Array(COLS);
+        if (randomSeed) {
+          for (let i = 0; i < COLS; i++) {
+            firstRow[i] = Math.random() < 0.5 ? 1 : 0;
+          }
+        } else {
+          firstRow[Math.floor(COLS / 2)] = 1;
+        }
+
+        state.history = [firstRow];
+        state.generation = 0;
+        state.accumulator = 0;
+        updateReadout();
+      }
+
+      function applyRule(left, center, right) {
+        const pattern = (left << 2) | (center << 1) | right;
+        return (RULE >> pattern) & 1;
+      }
+
+      function stepGeneration() {
+        const currentRow = state.history[state.history.length - 1];
+        const nextRow = new Uint8Array(COLS);
+
+        for (let i = 0; i < COLS; i++) {
+          const left = currentRow[(i - 1 + COLS) % COLS];
+          const center = currentRow[i];
+          const right = currentRow[(i + 1) % COLS];
+          nextRow[i] = applyRule(left, center, right);
+        }
+
+        state.history.push(nextRow);
+        if (state.history.length > ROWS) {
+          state.history.shift();
+        }
+
+        state.generation++;
+        updateReadout();
+      }
+
+      function update(dt) {
+        state.accumulator += dt;
+        while (state.accumulator >= STEP_INTERVAL) {
+          stepGeneration();
+          state.accumulator -= STEP_INTERVAL;
+        }
+      }
+
+      function render() {
+        ctx.fillStyle = "#000000";
+        ctx.fillRect(0, 0, WIDTH, HEIGHT);
+
+        if (CELL_SIZE >= 4) {
+          ctx.strokeStyle = "#141414";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          for (let x = 0; x <= WIDTH; x += CELL_SIZE) {
+            ctx.moveTo(x + 0.5, 0);
+            ctx.lineTo(x + 0.5, HEIGHT);
+          }
+          for (let y = 0; y <= HEIGHT; y += CELL_SIZE) {
+            ctx.moveTo(0, y + 0.5);
+            ctx.lineTo(WIDTH, y + 0.5);
+          }
+          ctx.stroke();
+        }
+
+        for (let r = 0; r < state.history.length; r++) {
+          const row = state.history[r];
+          const isNewestRow = r === state.history.length - 1;
+          ctx.fillStyle = isNewestRow ? "#00ff66" : "#ffffff";
+
+          for (let c = 0; c < COLS; c++) {
+            if (row[c] === 1) {
+              const pad = CELL_SIZE >= 4 ? 1 : 0;
+              ctx.fillRect(
+                c * CELL_SIZE + pad,
+                r * CELL_SIZE + pad,
+                CELL_SIZE - pad,
+                CELL_SIZE - pad
+              );
+            }
+          }
+        }
+      }
+
+      function loop(timestamp) {
+        if (!canvas.isConnected) return;
+
+        if (state.lastTime === null) {
+          state.lastTime = timestamp;
+        }
+
+        const dt = Math.min((timestamp - state.lastTime) / 1000, 0.1);
+        state.lastTime = timestamp;
+
+        if (state.running) {
+          update(dt);
+        }
+
+        render();
+        requestAnimationFrame(loop);
+      }
+
+      btnToggle.addEventListener("click", function () {
+        state.running = !state.running;
+        btnToggle.textContent = state.running ? "[ PAUZA ]" : "[ START ]";
+      });
+
+      btnStep.addEventListener("click", function () {
+        if (state.running) {
+          state.running = false;
+          btnToggle.textContent = "[ START ]";
+        }
+        stepGeneration();
+        render();
+      });
+
+      btnRandom.addEventListener("click", function () {
+        initSimulation(true);
+        render();
+      });
+
+      btnReset.addEventListener("click", function () {
+        initSimulation(false);
+        render();
+      });
+
+      setupCanvas();
+      initSimulation(false);
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</div>
+</section>
 </main></body></html>
