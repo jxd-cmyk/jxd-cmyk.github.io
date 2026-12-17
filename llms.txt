@@ -6,7 +6,7 @@ The GitHub Pages site is bilingual: Czech text appears first, followed by its En
 
 ## Bug Ware
 
-- [Bug Ware catalog](https://jxd-cmyk.github.io/#bugware): All nine apps with interface screenshots and Microsoft Store links.
+- [Bug Ware catalog](https://jxd-cmyk.github.io/#bugware): Eleven published apps with interface screenshots and Microsoft Store links.
 - [BIBUWAY](https://apps.microsoft.com/detail/9n2qxlzmr8st): Local history of file and folder changes on Windows.
 - [Bug Clock](https://apps.microsoft.com/detail/9nn4mqpz160t): Desktop clock with insect photography.
 - [Bug mdPad](https://apps.microsoft.com/detail/9p4s1sjvxv9k): Markdown and plain-text editor for Windows.
@@ -16,6 +16,8 @@ The GitHub Pages site is bilingual: Czech text appears first, followed by its En
 - [Spider Watch](https://apps.microsoft.com/detail/9p6fx1k5143z): Compact desktop system monitor.
 - [Bug Guard](https://apps.microsoft.com/detail/9NH4BVJ80J4H): Passive Windows change and event monitor.
 - [Bug Order](https://apps.microsoft.com/detail/9nhs1t4vwnz1?hl=en-US&gl=CZ): Find and review empty folders before removal.
+- [Bug Timer](https://apps.microsoft.com/detail/9n3trj2tpb87?hl=en-US&gl=CZ): Windows countdown timer with five named presets and a quick start.
+- [Bug Map](https://apps.microsoft.com/detail/9n5mdsw8nr2f?hl=en-US&gl=CZ): Explore folder sizes and file counts with a read-only scan.
 
 ## TuxRating (AI Snail Test)
 
