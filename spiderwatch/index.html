@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spider Watch: Přehled zatížení počítače pro Windows | JXD VibeLabs</title>
+<meta name="description" content="Malý panel na ploše ukazuje vytížení procesoru, paměť, stav disku C: a síťový provoz. Přidává hodiny, místní IP adresu a dobu od spuštění systému.">
+<link rel="canonical" href="https://jxd-cmyk.github.io/spiderwatch/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JXD VibeLabs">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:url" content="https://jxd-cmyk.github.io/spiderwatch/">
+<meta property="og:title" content="Spider Watch: Přehled zatížení počítače pro Windows | JXD VibeLabs">
+<meta property="og:description" content="Malý panel na ploše ukazuje vytížení procesoru, paměť, stav disku C: a síťový provoz. Přidává hodiny, místní IP adresu a dobu od spuštění systému.">
+<meta property="og:image" content="https://jxd.cz/wp-content/uploads/2026/10/SPIDERWATCH-1-1-1024x237.webp">
+<meta property="og:image:alt" content="Rozhraní aplikace Spider Watch">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--base:#070a0d;--panel:#0d131b;--text:#f4f6fb;--muted:#a9bacc;--edge:#354c65;--blue:#8ebeff;--cyan:#83efed;--yellow:#f9f17d;font:16px/1.6 "Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--text);overflow-wrap:anywhere}
+header,main,footer{max-width:1130px;margin:auto;padding-inline:clamp(1rem,4vw,2.4rem)}
+header nav,footer p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding-block:1.15rem;border-bottom:1px solid var(--edge)}
+footer p{border-bottom:0;border-top:1px solid var(--edge);color:var(--muted);margin:0}
+a{color:var(--cyan);text-underline-offset:.25em}a:hover{color:var(--yellow)}a:focus-visible{outline:2px solid var(--yellow);outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1;letter-spacing:-.05em;margin:.4rem 0 1rem}
+h2,h3{color:var(--blue);line-height:1.25}h2{font-size:clamp(1.45rem,3vw,2rem);margin-bottom:.8rem}h3{margin-bottom:.5rem}
+.tag{color:var(--yellow);font-weight:bold;font-size:.84rem;letter-spacing:.08em}.muted{color:var(--muted)}
+.hero,.card{background:var(--panel);border:1px solid var(--edge);padding:clamp(1rem,3vw,1.8rem)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(1rem,4vw,2.6rem);align-items:center;margin-top:1.8rem}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--edge)}figcaption{font-size:.875rem;margin-top:.4rem}
+.button{display:inline-block;border:1px solid var(--cyan);padding:.5rem .85rem;font-weight:bold;text-decoration:none}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.2rem;margin-top:1.15rem}
+section:not(.hero){margin-block:2rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.grid p+p,.card p+p{margin-top:.65rem}.links{padding-inline-start:1.35rem;margin:0}.links li+li{margin-top:.35rem}
+@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Navigace / Navigation"><a href="/#bugware">← JXD VibeLabs / Bug Ware</a><a href="#english" lang="en">English ↓</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="product-name">
+  <div>
+    <p class="tag">JXD VIBELABS / BUG WARE [07]</p>
+    <h1 id="product-name">Spider Watch</h1>
+    <p>Malý panel na ploše ukazuje vytížení procesoru, paměť, stav disku C: a síťový provoz. Přidává hodiny, místní IP adresu a dobu od spuštění systému.</p>
+    <div class="actions"><a class="button" href="https://apps.microsoft.com/detail/9p6fx1k5143z">Otevřít v Microsoft Store</a></div>
+    <p class="muted" style="margin-top:.7rem">Windows 10 (sestavení 17763) nebo novější · x64</p>
+  </div>
+  <figure>
+    <a href="https://jxd.cz/wp-content/uploads/2026/10/SPIDERWATCH-1-1-1024x237.webp"><img src="https://jxd.cz/wp-content/uploads/2026/10/SPIDERWATCH-1-1-1024x237.webp" width="1024" height="237" alt="Zvětšit snímek rozhraní Spider Watch" decoding="async"></a>
+    <figcaption class="muted">Spider Watch ve Windows. Kliknutím zvětšíte snímek.</figcaption>
+  </figure>
+</section>
+<section aria-labelledby="funkce">
+  <h2 id="funkce">Co Spider Watch umí</h2>
+  <div class="grid">
+    <article class="card"><h3>01 / Procesor, paměť a disk</h3><p>Rozlište aktivitu disku C: od jeho volné a celkové kapacity.</p></article>
+    <article class="card"><h3>02 / Živý síťový provoz</h3><p>Sledujte okamžité stahování a odesílání v přibližně tříminutovém grafu.</p></article>
+    <article class="card"><h3>03 / Nejvytíženější procesy</h3><p>Panel zobrazuje zvlášť tři procesy s nejvyšším vytížením procesoru a tři s největší spotřebou paměti.</p></article>
+    <article class="card"><h3>04 / Panel po ruce</h3><p>Přesuňte nebo uzamkněte jeho polohu, nechte jej v popředí nebo použijte ovládání v oznamovací oblasti. Historie zůstává místně sedm kalendářních dní.</p></article>
+  </div>
+</section>
+<section class="card" aria-labelledby="english" lang="en">
+  <h2 id="english">Spider Watch for Windows</h2>
+  <p>A compact Windows dashboard for CPU, RAM, C: drive activity and capacity, and current network traffic. It also shows the busiest processes and keeps seven calendar days of history on the PC.</p>
+  <p class="muted">Network rates reflect current traffic, not the maximum speed of your connection.</p>
+  <div class="actions"><a href="https://apps.microsoft.com/detail/9p6fx1k5143z">Open in Microsoft Store →</a><a href="https://jxd.cz/code-is-poetry/spiderwatch/#spider-watch-user-guide">Read the English user guide →</a></div>
+</section>
+<section class="card" aria-labelledby="odkazy">
+  <h2 id="odkazy">Další informace</h2>
+  <p style="margin-bottom:.65rem">Síťové údaje vyjadřují právě probíhající provoz, nikoli maximální rychlost připojení.</p>
+  <ul class="links">
+    <li><a href="https://jxd.cz/code-is-poetry/spiderwatch/#spider-watch-user-guide">Uživatelská příručka (anglicky)</a></li>
+    <li><a href="https://jxd.cz/code-is-poetry/spiderwatch/privacy-policy-for-jxd-vibelabs-spiderwatch/">Zásady ochrany soukromí</a></li>
+    <li><a href="https://jxd.cz/code-is-poetry/spiderwatch/">Původní produktová stránka na jxd.cz</a></li>
+  </ul>
+</section>
+</main>
+<footer><p><span>Software © Jiří X. Doležal</span><a href="/#bugware">Zpět na Bug Ware ↑</a></p></footer>
+</body>
+</html>
