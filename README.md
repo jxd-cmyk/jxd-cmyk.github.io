@@ -106,37 +106,6 @@ The page will feature an animation depicting the growth of a ammonite shell, fro
 
 ---
 
-# [Bug Ware](https://apps.microsoft.com/search/publisher?name=Ji%C5%99%C3%AD+X.+Dole%C5%BEal&hl=en-US&gl=CZ) \
----
-
-<img width="500" height="221" alt=" Bug" src="https://github.com/user-attachments/assets/91bd0522-9b14-4b2b-922e-3fbb04d42e50" />
-
-- BIBUWAY - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9n2qxlzmr8st?hl=en-US&gl=CZ) 
-- Bug Clock - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9nn4mqpz160t?hl=en-US&gl=CZ) 
-- Bug mdPad - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9p4s1sjvxv9k?hl=en-US&gl=CZ) 
-- Bug Player - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9nnqp58bbrs4?hl=en-US&gl=CZ) 
-- Bug Video - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9pcwj80qc9bn?hl=en-US&gl=CZ) 
-- BugDance - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9n2sxrc95vv5?hl=en-US&gl=CZ) 
-- Spider Watch - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9p6fx1k5143z?hl=en-US&gl=CZ) 
-
-<img width="500" height="375" alt="Bug_Clock" src="https://github.com/user-attachments/assets/ce283ad1-1759-473b-ac26-7cbc936eeb14" />
-
----
-
-# [Hell Ware](https://apps.microsoft.com/detail/9p94gjp7xnff?hl=en-US&gl=CZ) \
-
----
-
-<img width="500" height="282" alt="Diabolus" src="https://github.com/user-attachments/assets/63468c18-2ca0-47ef-ab0d-4a4584caeb87" />
-
-- Bats Swarm - [X] SOLVED [Microsoft Store](https://apps.microsoft.com/detail/9p94gjp7xnff?hl=en-US&gl=CZ)  
-
-<img width="500" height="375" alt="Bats_Swar" src="https://github.com/user-attachments/assets/c60c6fde-cce1-4732-801c-e24cb97c6fae" />
-
----
----
-
-
 ```js
 Entropie jevu se rovná nule, když je tento jev jednoznačně určený.
 Entropie libovolného jevu se blíží k hodnotě nula (maximální určitosti systému), když se pravděpodobnost jevu blíží hodnotě jedna nebo nula.
